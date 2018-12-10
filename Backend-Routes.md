@@ -16,7 +16,7 @@
 
 ### `businesses`
 
-* `GET /api/biz` - returns all businesses
+* `GET /api/biz` - returns all businesses with specific tag
 * `GET /api/biz/:biz_id` - returns a specific business
 
 ### `reviews`
