@@ -19,21 +19,28 @@ column name       | data type | details
 column name       | data type | details
 ------------------|-----------|-----------------------
 `id`              | integer   | not null, primary key
-`business_name`   | string    | not null, indexed
+`biz_name`        | string    | not null, indexed
 `price`           | integer   | not null
 `address`         | string    | not null, indexed, unique
+`lat`             | float     | not null
+`lng`             | float     | not null
 `rating`          | integer   | not null
 `hours`           | text      | not null
 `business_info`   | text      | not null
 `phone_number`    | string    | optional
 `website`         | string    | optional
+`take_out`        | boolean   | 
+`credit_card`     | boolean   | 
+`bike_parking`    | boolean   | 
+`free_wifi`       | boolean   | 
+`dogs_allowed`    | boolean   | 
 `owner_id`        | integer   | not null, foreign key, indexed
 `created_at`      | datetime  | not null
 `updated_at`      | datetime  | not null
 
 * belongs_to owner
 * has_many reviews
-* index on `business_name`
+* index on `biz_name`
 * index on `address, unique: true`
 * index on `owner_id`
 * `owner_id` refers to a `user`
@@ -44,14 +51,38 @@ column name       | data type | details
 `id`              | integer   | not null, primary key
 `body `           | text      | not null
 `rating`          | integer   | not null
-`business_id`     | integer   | not null, foreign key, indexed
+`biz_id`          | integer   | not null, foreign key, indexed
 `author_id`       | integer   | not null, foreign key, indexed
 `created_at`      | datetime  | not null
 `updated_at`      | datetime  | not null
 
 * belongs_to business
 * belongs_to author
-* index on `business_id`
+* index on `biz_id`
 * index on `author_id`
-* `business_id` refers to a `business`
+* `biz_id` refers to a `business`
 * `author_id` refers to a `user`
+
+## `tags`
+column name       | data type | details
+------------------|-----------|-----------------------
+`id`              | integer   | not null, primary key
+`name`            | integer   | not null, indexed, unique
+`created_at`      | datetime  | not null
+`updated_at`      | datetime  | not null
+
+* index on `name`
+
+## `taggings`
+column name       | data type | details
+------------------|-----------|-----------------------
+`id`              | integer   | not null, primary key
+`biz_id`          | integer   | not null, foreign key, indexed
+`tag_id`          | integer   | not null, foreign key, indexed
+`created_at`      | datetime  | not null
+`updated_at`      | datetime  | not null
+
+* index on `[biz_id, tag_id], unique: true`
+* index on `tag_id`
+* `biz_id` refers to a `business`
+* `tag_id` refers to a `tag`
