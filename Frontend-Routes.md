@@ -12,10 +12,8 @@
   * `Session form`
 * `/signup` - Signup form
   * `Session form`
-* `/biz/:bizId` - Business show page
+* `/biz/:bizId` - Business show page with reviews for that business
   * `Biz Show`
-* `/biz/:bizId/reviews` - Business reviews
-  * `Review Index`
 * `/biz/:bizId/:reviewId/edit` - Edit review
   * `Review Form`
 * `/reviews` - Create new review for a business
