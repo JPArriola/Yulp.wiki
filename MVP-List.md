@@ -25,3 +25,9 @@ Yulp is a Yelp clone which gives users the ability to search for local businesse
 * Business location is displayed on the map on the business page
 
 **7. Production README**
+* Written overview of key features and technologies used.
+
+## Styling
+* Adequate styling
+* Smooth, bug-free navigation
+* Adequate seeding to demonstrate features
