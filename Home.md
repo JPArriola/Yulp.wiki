@@ -2,6 +2,8 @@ Welcome to my Yelp clone wiki!
 
 # Yulp Design Documents
 
+[Live Website Placeholder]()
+
 * [MVP List](https://github.com/JPArriola/Yulp/wiki/MVP-List)
 * [Schema](https://github.com/JPArriola/Yulp/wiki/Schema)
 * [Sample State](https://github.com/JPArriola/Yulp/wiki/Sample-State)
