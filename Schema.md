@@ -21,7 +21,11 @@ column name       | data type | details
 `id`              | integer   | not null, primary key
 `biz_name`        | string    | not null, indexed
 `price`           | integer   | not null
-`address`         | string    | not null, indexed, unique
+`address_1`       | string    | not null, indexed, unique
+`address_2`       | string    | optional
+`city`            | string    | not null, indexed
+`state`           | string    | not null, indexed
+`zip`             | string    | not null, indexed
 `lat`             | float     | not null
 `lng`             | float     | not null
 `rating`          | integer   | not null
@@ -41,7 +45,10 @@ column name       | data type | details
 * belongs_to owner
 * has_many reviews
 * index on `biz_name`
-* index on `address, unique: true`
+* index on `address_1, unique: true`
+* index on `city`
+* index on `state`
+* index on `zip`
 * index on `owner_id`
 * `owner_id` refers to a `user`
 
@@ -67,7 +74,7 @@ column name       | data type | details
 column name       | data type | details
 ------------------|-----------|-----------------------
 `id`              | integer   | not null, primary key
-`name`            | integer   | not null, indexed, unique
+`name`            | string    | not null, indexed, unique
 `created_at`      | datetime  | not null
 `updated_at`      | datetime  | not null
 
