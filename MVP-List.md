@@ -6,22 +6,22 @@ Yulp is a Yelp clone which gives users the ability to search for local businesse
 * Users can sign up, sign in, and log out
 * Users can use a guest/demo login
 
-**2. Production README**
+**2. Hosting on Heroku**
 
-**3. Hosting on Heroku**
-
-**4. Business Page**
+**3. Business Page**
 * Displays the business information
 * Displays the business reviews
 * Displays the location of the business on the map
 
-**5. Search**
+**4. Search**
 * Allow businesses to be searched for by their name, location, or a tag
 
-**6. Reviews**
+**5. Reviews**
 * Users who are logged in can create reviews
 * Users can edit/delete reviews they have created
 * Reviews are available for anyone to view
 
-**7. Map**
+**6. Map**
 * Business location is displayed on the map on the business page
+
+**7. Production README**
