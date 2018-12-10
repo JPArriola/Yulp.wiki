@@ -1,1 +1,9 @@
 Welcome to my Yelp clone wiki!
+
+# Yulp Design Documents
+
+* [MVP List](https://github.com/JPArriola/Yulp/wiki/MVP-List)
+* [Schema](https://github.com/JPArriola/Yulp/wiki/Schema)
+* [State Shape](https://github.com/JPArriola/Yulp/wiki/State-Shape)
+* [Frontend Routes](https://github.com/JPArriola/Yulp/wiki/Frontend-Routes)
+* [Backend Routes](https://github.com/JPArriola/Yulp/wiki/Backend-Routes)
