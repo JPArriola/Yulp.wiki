@@ -26,7 +26,7 @@ column name       | data type | details
 `address_2`       | string    | optional
 `city`            | string    | not null, indexed
 `state`           | string    | not null, indexed
-`zip`             | string    | not null, indexed
+`zipcode`         | string    | not null, indexed
 `lat`             | float     | not null
 `lng`             | float     | not null
 `rating`          | integer   | not null
