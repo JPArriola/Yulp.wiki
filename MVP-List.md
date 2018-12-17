@@ -18,11 +18,11 @@ Yulp is a Yelp clone which gives users the ability to search for local businesse
 * Users can edit/delete reviews they have created
 * Reviews are available for anyone to view
 
-**5. Search(2 days)**
-* Allow businesses to be searched for by their name, location, or a tag
-
-**6. Map(2 days)**
+**5. Map(2 days)**
 * Business location is displayed on the map on the business page
+
+**6. Search(2 days)**
+* Allow businesses to be searched for by their name, location, or a tag
 
 **7. Production README**
 * Written overview of key features and technologies used.
