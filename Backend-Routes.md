@@ -24,4 +24,4 @@
 * `POST /api/biz/:biz_id/reviews` - writes a new review 
 * `GET /api/biz/:biz_id/reviews` - returns all reviews for the specific business
 * `PATCH /api/reviews/:id` - edit a review
-* `DELETE /api/reviews/:id - delete a review
+* `DELETE /api/reviews/:id` - delete a review
